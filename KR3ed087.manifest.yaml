@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ed087_000.yaml, hash: 'sha256:1b62dee2fc70711fe00ab326652a6c16f9b79c68bbbdb9419e5dd5354e21aad0'}
+  - {seq: 0, filename: KR3ed087_000.yaml, hash: 'sha256:415568e2f248d55512ee9ba26ec024de42c8de92963d7a5f6564cd3a7f5e6edf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed087_000.markers.yaml, hash: 'sha256:8b06cba743d83d6fb2226f9dbfefa6d21434708089ec31916c47a3d4eb015ae0'}
+  - {seq: 0, role: markers, filename: assets/KR3ed087_000.markers.yaml, hash: 'sha256:f0640aeee5a3bb7908a80957c7ff712c0ee6519d0eb0952da24b35b22f081573'}
 table_of_contents:
 - ref:
     seq: 0
@@ -31,7 +31,4 @@ table_of_contents:
   label: 通治方
   type: section
   level: 1
-hash: sha256:d41f4e6167c656eda81f50bf2b9086f6476cda9d38a6cb1aeb80575ad2d04029
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1366f919bd0a83e16eb1ce7703c24cf1d82db16e3ad85027ab42b21219ee22e5
