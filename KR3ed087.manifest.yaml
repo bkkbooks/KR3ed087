@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ed087/v1
 canonical_location: https://kanripo.org/bkk/KR3ed087/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 醫方證治彙編歌訣
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ed087_000.yaml, hash: 'sha256:415568e2f248d55512ee9ba26ec024de42c8de92963d7a5f6564cd3a7f5e6edf'}
+  - {seq: 0, filename: KR3ed087_000.yaml, hash: 'sha256:9aec119aa9dfead25b6c4722f8f2d07c628438dafa00dd5c20c23e35bafa71b1'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed087_000.markers.yaml, hash: 'sha256:f0640aeee5a3bb7908a80957c7ff712c0ee6519d0eb0952da24b35b22f081573'}
+  - {seq: 0, role: markers, filename: assets/KR3ed087_000.markers.yaml, hash: 'sha256:eeda8d4050efa2001a18721eac83cc2adab37b5a9e1e4b1ca981044eda90fa1f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -31,4 +31,7 @@ table_of_contents:
   label: 通治方
   type: section
   level: 1
-hash: sha256:1366f919bd0a83e16eb1ce7703c24cf1d82db16e3ad85027ab42b21219ee22e5
+hash: sha256:f85558b99721f04cf4e57b9bdee31bc615f0782936528ac94a15459e07a3137d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
