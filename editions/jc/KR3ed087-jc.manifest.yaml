@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ed087_000-jc.yaml, hash: 'sha256:415568e2f248d55512ee9ba26ec024de42c8de92963d7a5f6564cd3a7f5e6edf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed087_000-jc.markers.yaml, hash: 'sha256:2e2d3ec120ffadc141f2d2933f4ac61babe01c146a796e7ac0e0877b5b3a801a'}
+  - {seq: 0, role: markers, filename: assets/KR3ed087_000-jc.markers.yaml, hash: 'sha256:f13de6a3f6bf5074037481f98da4b2da9027e06730d0a0ac52377d86ff56b040'}
 table_of_contents:
 - ref:
     seq: 0
@@ -31,4 +31,4 @@ table_of_contents:
   label: 通治方
   type: section
   level: 1
-hash: sha256:e366febb89518cfbc28c932bc6b0445ac9f03f5dc7bf4311aaa1088c6f32ebfa
+hash: sha256:59a946f3c698996dd57062a8142b167100da783ee417bba068e5bbe48800cef4
